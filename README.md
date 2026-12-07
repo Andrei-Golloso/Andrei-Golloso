@@ -24,7 +24,7 @@
 
 <img src="./assets/skills.svg" width="100%" alt="skills.sh: web and app development, database and system design, networking, computer hardware and systems" />
 
-<img src="./assets/techstack.svg" width="100%" alt="Tech stack: languages, frameworks, databases, servers, hosting, design tools, version control, IDEs and other tools" />
+<img src="./assets/techstack.svg" width="100%" alt="Tech stack by category: languages, frameworks, databases, servers, hosting, design, tools and IDEs, version control, and Cisco Packet Tracer" />
 
 ---
 
@@ -34,10 +34,9 @@
 
 <img src="./assets/stats.svg" width="100%" alt="certificates.sh: Cisco NetAcad and Coursera certificates with overall total" />
 
+<img src="./assets/github-stats.svg" width="100%" alt="Andrei B. Golloso's GitHub stats and most used languages" />
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Andrei-Golloso&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=818CF8&text_color=E2E8F0&include_all_commits=false&count_private=false" alt="Andrei's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Andrei-Golloso&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=E2E8F0&layout=compact&include_all_commits=false&count_private=false" alt="Andrei's top languages" />
-  <br/>
   <img width="100%" src="https://github-readme-activity-graph-eight.vercel.app/graph?username=Andrei-Golloso&bg_color=020617&color=94A3B8&line=22D3EE&point=818CF8&area=true&hide_border=true&area_color=22D3EE" alt="Contribution activity graph" />
   <br/>
   <img src="https://github-profile-trophy-eight.vercel.app/?username=Andrei-Golloso&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
