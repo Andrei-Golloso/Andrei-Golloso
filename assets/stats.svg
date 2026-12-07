@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="899" height="299" rx="13" fill="#020617" stroke="#1e293b"/><path d="M13 1H887Q899 1 899 13V42H1V13Q1 1 13 1Z" fill="#0b1120"/><circle cx="23" cy="21" r="6" fill="#ff5f56"/><circle cx="47" cy="21" r="6" fill="#ffbd2e"/><circle cx="71" cy="21" r="6" fill="#27c93f"/><text x="450" y="26" fill="#94a3b8" font-size="13" text-anchor="middle">certificates.sh - overall</text><text x="33" y="75" font-size="13" font-weight="700" fill="#22d3ee">$ ./certificates --overall</text><circle cx="200" cy="170" r="48" fill="none" stroke="#1e293b" stroke-width="9"/><circle cx="200" cy="170" r="48" fill="none" stroke="#22d3ee" stroke-width="9" stroke-linecap="round" stroke-dasharray="256.4 301.6" transform="rotate(-90 200 170)"/><text x="200" y="177.0" fill="#f8fafc" font-size="20" font-weight="700" text-anchor="middle">4</text>
+<text x="200" y="248" fill="#94a3b8" font-size="13" text-anchor="middle">Cisco NetAcad</text>
+<circle cx="450" cy="160" r="66" fill="none" stroke="#1e293b" stroke-width="11"/><circle cx="450" cy="160" r="66" fill="none" stroke="#facc15" stroke-width="11" stroke-linecap="round" stroke-dasharray="373.2 414.7" transform="rotate(-90 450 160)"/><text x="450" y="169.8" fill="#f8fafc" font-size="28" font-weight="700" text-anchor="middle">4+</text>
+<text x="450" y="258" fill="#94a3b8" font-size="13" text-anchor="middle">OVERALL</text>
+<circle cx="700" cy="170" r="48" fill="none" stroke="#1e293b" stroke-width="9"/><circle cx="700" cy="170" r="48" fill="none" stroke="#818cf8" stroke-width="9" stroke-linecap="round" stroke-dasharray="256.4 301.6" transform="rotate(-90 700 170)"/><text x="700" y="177.0" fill="#f8fafc" font-size="20" font-weight="700" text-anchor="middle">--</text>
+<text x="700" y="248" fill="#94a3b8" font-size="13" text-anchor="middle">Coursera</text>
+</svg>

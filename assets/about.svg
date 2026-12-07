@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="228" viewBox="0 0 900 228" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="899" height="227" rx="13" fill="#020617" stroke="#1e293b"/><path d="M13 1H887Q899 1 899 13V42H1V13Q1 1 13 1Z" fill="#0b1120"/><circle cx="23" cy="21" r="6" fill="#ff5f56"/><circle cx="47" cy="21" r="6" fill="#ffbd2e"/><circle cx="71" cy="21" r="6" fill="#27c93f"/><text x="450" y="26" fill="#94a3b8" font-size="13" text-anchor="middle">about.md</text><text x="30" y="82" fill="#f8fafc" font-size="14" text-anchor="start">Hi, I'm Andrei Golloso, a BS Information Technology student at the University of Caloocan City.</text>
+<text x="30" y="104" fill="#f8fafc" font-size="14" text-anchor="start">I'm interested in software development and networking, building my programming fundamentals</text>
+<text x="30" y="126" fill="#f8fafc" font-size="14" text-anchor="start">through hands-on projects and turning what I learn into something practical.</text>
+<text x="30" y="158" fill="#22d3ee" font-size="14" font-weight="700" text-anchor="start">[~]</text>
+<text x="66" y="158" fill="#f8fafc" font-size="14" text-anchor="start">Focused on Java and programming fundamentals</text>
+<text x="30" y="180" fill="#22d3ee" font-size="14" font-weight="700" text-anchor="start">[~]</text>
+<text x="66" y="180" fill="#f8fafc" font-size="14" text-anchor="start">Learning databases and SQL, practicing data structures</text>
+<text x="30" y="202" fill="#22d3ee" font-size="14" font-weight="700" text-anchor="start">[~]</text>
+<text x="66" y="202" fill="#f8fafc" font-size="14" text-anchor="start">Open to internships, collaborations, and learning opportunities</text>
+</svg>
