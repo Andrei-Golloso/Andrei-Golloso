@@ -188,9 +188,6 @@ if __name__ == '__main__':
     ap.add_argument('--empty', action='store_true'); ap.add_argument('--demo', action='store_true')
     ap.add_argument('--output', type=pathlib.Path, default=OUTPUT)
     a = ap.parse_args()
-    # Never let --demo/--empty overwrite the real, tracked terminal.svg
-    if (a.demo or a.empty) and a.output == OUTPUT:
-        a.output = ROOT / 'assets/terminal.preview.svg'
     data = None if a.empty else sample() if a.demo else fetch()
     a.output.write_text(build(data, a.demo), encoding='utf-8')
     print('wrote', a.output)
