@@ -12,6 +12,7 @@
   <a href="mailto:ab.golloso.bsit2024@gmail.com"><img src="./assets/social-email.svg" height="40" alt="Email" /></a>
   <a href="https://discord.com/users/695169541621415956"><img src="./assets/social-discord.svg" height="40" alt="Discord" /></a>
   <a href="https://www.instagram.com/drei.golloso/"><img src="./assets/social-instagram.svg" height="40" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/YOUR_FACEBOOK_USERNAME"><img src="./assets/social-facebook.svg" height="40" alt="Facebook" /></a>
 </div>
 
 ---
@@ -53,7 +54,7 @@
 </div>
 
 ```sh
-andrei@github:~$ exit
+Andrei-Golloso@github:~$ exit
 # Session ended. Thanks for stopping by!
 ```
 
