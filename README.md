@@ -2,7 +2,7 @@
 <div align="center">
   <img src="./assets/terminal.svg" width="100%" alt="Andrei-Golloso@github neofetch: Andrei B. Golloso, IT student and developer at University of Caloocan City, with git activity and a ~/.plan checklist" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=%24+init+developer_profile;%24+build+things+%26+learn+by+shipping;%24+Connected+by+curiosity" alt="Animated developer tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=%24+echo+%22Hello%2C+World%21%22;%24+ping+opportunities;%24+while+%28alive%29+%7B+learn%28%29%3B+build%28%29%3B+%7D" alt="Animated developer tagline" />
 </div>
 
 <br/>
